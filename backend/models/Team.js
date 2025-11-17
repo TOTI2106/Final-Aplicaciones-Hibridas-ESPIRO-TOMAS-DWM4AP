@@ -28,7 +28,6 @@ const teamSchema = new mongoose.Schema({
   timestamps: true
 });
 
-// Validar máximo 6 pokémon por equipo
 teamSchema.pre('save', function(next) {
   if (this.pokemons.length > 6) {
     return next(new Error('Un equipo no puede tener más de 6 Pokémon'));

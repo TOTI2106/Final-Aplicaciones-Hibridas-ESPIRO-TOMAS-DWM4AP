@@ -16,18 +16,53 @@ const pokemonSchema = new mongoose.Schema({
     required: true
   }],
   stats: {
-    hp: { type: Number, required: true },
-    attack: { type: Number, required: true },
-    defense: { type: Number, required: true },
-    speed: { type: Number, required: true }
+    hp: { 
+      type: Number, 
+      required: true,
+      min: 1,
+      max: 255
+    },
+    attack: { 
+      type: Number, 
+      required: true,
+      min: 1,
+      max: 255
+    },
+    defense: { 
+      type: Number, 
+      required: true,
+      min: 1,
+      max: 255
+    },
+    speed: { 
+      type: Number, 
+      required: true,
+      min: 1,
+      max: 255
+    }
   },
   abilities: [{
-    type: String
+    type: String,
+    required: true
   }],
-  height: Number,
-  weight: Number,
-  sprite: String,
-  description: String
+  height: {
+    type: Number,
+    required: true,
+    min: 0.1
+  },
+  weight: {
+    type: Number,
+    required: true,
+    min: 0.1
+  },
+  sprite: {
+    type: String,
+    required: true
+  },
+  description: {
+    type: String,
+    required: true
+  }
 }, {
   timestamps: true
 });

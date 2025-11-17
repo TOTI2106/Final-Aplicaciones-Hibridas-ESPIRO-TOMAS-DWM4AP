@@ -12,7 +12,6 @@ exports.register = async (req, res) => {
   try {
     const { username, email, password } = req.body;
 
-    // Validaciones
     if (!username || !email || !password) {
       return res.status(400).json({ message: 'Todos los campos son requeridos' });
     }
@@ -25,7 +24,6 @@ exports.register = async (req, res) => {
       return res.status(400).json({ message: 'El usuario debe tener al menos 3 caracteres' });
     }
 
-    // Verificar si usuario existe
     const userExists = await User.findOne({ 
       $or: [{ email }, { username }] 
     });
@@ -34,7 +32,6 @@ exports.register = async (req, res) => {
       return res.status(400).json({ message: 'El usuario o email ya existe' });
     }
 
-    // Crear usuario
     const user = await User.create({
       username,
       email,

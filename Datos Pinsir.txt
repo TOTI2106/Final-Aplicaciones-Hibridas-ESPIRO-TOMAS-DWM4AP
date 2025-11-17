@@ -1,0 +1,18 @@
+127
+Pinsir
+Bicho
+Ninguno
+1.5
+55.0
+https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/127.png
+
+HP: 65
+
+Ataque: 125
+
+Defensa: 100
+
+Velocidad: 85
+
+Hyper Cutter
+Pinsir es un Pokémon muy fuerte que usa sus poderosas pinzas para atrapar y aplastar a sus presas. Si no puede encontrar comida, se vuelve muy irritable.
